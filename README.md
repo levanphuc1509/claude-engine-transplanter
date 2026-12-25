@@ -5,6 +5,7 @@
 ![Dependencies: Zero](https://img.shields.io/badge/dependencies-zero-brightgreen)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 
+**A project that helps convert repositories, plugins, skills, etc., designed for Claude into skills that can be used by other AIs.**
 **Read-only X-Ray scanner, de-chassis methodology, and upstream tracker** for turning Claude-specific repositories, plugins, and skills into safe, portable, low-token capabilities for **any AI coding agent**.
 
 > Don't install untrusted third-party AI plugins blind. X-Ray the repo read-only, strip the vendor-locked wrapper, extract the real engine, and ship a clean universal `SKILL.md`.
