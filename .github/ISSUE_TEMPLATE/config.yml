@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security Vulnerability Report
+    url: https://github.com/levanphuc1509/claude-engine-transplanter/security/advisories/new
+    about: Privately report scanner bypasses, traversal bugs, or injection issues (see SECURITY.md).

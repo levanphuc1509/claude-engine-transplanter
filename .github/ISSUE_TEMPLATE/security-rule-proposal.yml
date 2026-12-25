@@ -1,0 +1,38 @@
+name: Security Scanner Rule Proposal
+description: Propose a new static red-flag rule or tighten an existing scanner heuristic.
+title: "[Security Rule] "
+labels: ["security", "proposal"]
+body:
+  - type: textarea
+    id: vector
+    attributes:
+      label: Threat Vector
+      description: Describe the risky behavior the scanner should flag. Do NOT paste live exploits or private data.
+    validations:
+      required: true
+
+  - type: textarea
+    id: example
+    attributes:
+      label: Safe Synthetic Example
+      description: Provide a harmless synthetic snippet that should trigger the proposed rule.
+    validations:
+      required: true
+
+  - type: textarea
+    id: false_positives
+    attributes:
+      label: Potential False Positives
+      description: List benign docs/code patterns that could accidentally match and how to avoid them.
+
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Suggested Severity
+      options:
+        - Critical (code execution / credential theft)
+        - High (unsafe install hook / traversal)
+        - Medium (risky permission / unverified fetcher)
+        - Low (informational hygiene warning)
+    validations:
+      required: true

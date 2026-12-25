@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "claude-engine-transplanter"
+version = "0.1.0"
+description = "Read-only X-Ray scanner, de-chassis methodology, and upstream tracker for porting Claude-specific repositories, plugins, and skills to any AI coding agent."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Le Van Phuc" }]
+keywords = [
+    "claude",
+    "ai-agents",
+    "skills",
+    "mcp",
+    "security-scanner",
+    "copilot",
+    "cursor",
+    "zero-dependencies",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Security",
+    "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = []
+
+[project.scripts]
+claude-transplanter = "claude_engine_transplanter.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/levanphuc1509/claude-engine-transplanter"
+Repository = "https://github.com/levanphuc1509/claude-engine-transplanter"
+Issues = "https://github.com/levanphuc1509/claude-engine-transplanter/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]

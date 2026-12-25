@@ -1,0 +1,40 @@
+name: Engine / Host Mapping Proposal
+description: Propose a new Claude chassis pattern, de-chassis rule, or AI host mapping.
+title: "[Proposal] "
+labels: ["enhancement", "proposal"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Target Pattern
+      description: Which Claude-specific wrapper, plugin convention, or host limitation does this address?
+      placeholder: Example - Detect a new Claude hook manifest key or add MCP target docs for a new AI IDE.
+    validations:
+      required: true
+
+  - type: input
+    id: hosts
+    attributes:
+      label: Target AI Hosts
+      description: Which AI coding hosts benefit from this proposal?
+      placeholder: e.g., GitHub Copilot, Cursor, Windsurf, Cline, Kilo Code, Antigravity
+    validations:
+      required: true
+
+  - type: textarea
+    id: mapping
+    attributes:
+      label: Proposed Universal Mapping
+      description: Describe the portable replacement and why it preserves 100% of the functional engine.
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safety & Scope Check
+      options:
+        - label: Remains strictly read-only and requires zero runtime dependencies.
+          required: true
+        - label: Examples contain no secrets, tokens, or personal local paths.
+          required: true

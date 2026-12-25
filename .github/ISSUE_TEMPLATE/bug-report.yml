@@ -1,0 +1,43 @@
+name: Bug Report
+description: Report incorrect scanner output, upstream check errors, or CLI bugs.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "**Privacy reminder:** Never paste API keys, tokens, credentials, or personal local paths."
+
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating System
+      options:
+        - Windows
+        - macOS
+        - Linux
+    validations:
+      required: true
+
+  - type: input
+    id: python_version
+    attributes:
+      label: Python Version
+      placeholder: e.g., 3.12.4
+    validations:
+      required: true
+
+  - type: textarea
+    id: command
+    attributes:
+      label: Command & Synthetic Reproduction
+      description: Exact command run and minimal synthetic directory/file structure to reproduce.
+    validations:
+      required: true
+
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Expected vs. Actual Output
+      description: Paste sanitized output showing the mismatch.
+    validations:
+      required: true
